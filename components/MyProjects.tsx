@@ -104,8 +104,8 @@ const featuredProject: Project = {
   ],
   accent: "from-cyan-400 via-violet-400 to-emerald-300",
   icon: FiLayers,
-  link: "https://hotooffers.com",
-  liveLink: "https://hotooffers.com",
+  link: "https://hoto-offers.netlify.app/",
+  liveLink: "https://hoto-offers.netlify.app/",
 };
 
 const caseStudies: Project[] = [
@@ -146,7 +146,7 @@ const caseStudies: Project[] = [
     ],
     accent: "from-emerald-300 via-teal-300 to-cyan-300",
     icon: FiShoppingBag,
-    liveLink: "#",
+    liveLink: "https://viscora.com.au",
   },
   {
     title: "Doctor Appointment Platform",
