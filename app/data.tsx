@@ -142,7 +142,7 @@ export const projectsList = [
     title: "Shopify Custom Storefront - E-commerce Architecture",
     description:
       "A tailored Shopify storefront built with custom Liquid theme architecture, modular sections, predictive search, quick-add modal interactions, dynamic collection filtering, and responsive product showcases.",
-    weblink: "#",
+    weblink: "https://viscora.com.au",
     gitlink: "#",
   },
   // Doctor Appointment Booking
