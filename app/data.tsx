@@ -78,12 +78,36 @@ export const primaryServices = [
 ];
 
 export const supportingCapabilities = [
-  { label: "UI/UX Design", description: "Design systems, interactive prototypes, dark/light themes, typography, and motion design." },
-  { label: "Backend & API Development", description: "RESTful APIs, Node.js / Express services, serverless cloud functions, and database modeling." },
-  { label: "Payment Integrations", description: "Payment gateways, checkout flows, transaction management, and billing workflows." },
-  { label: "Cloud Deployment", description: "Production releases, DNS setup, cloud hosting configuration, and automated builds." },
-  { label: "Third-Party Integrations", description: "Messaging (email/SMS/WhatsApp), analytics, CMS platforms, and external APIs." },
-  { label: "Maintenance & Support", description: "Post-launch technical support, performance audits, bug fixes, and feature iterations." },
+  {
+    label: "UI/UX Design",
+    description:
+      "Design systems, interactive prototypes, dark/light themes, typography, and motion design.",
+  },
+  {
+    label: "Backend & API Development",
+    description:
+      "RESTful APIs, Node.js / Express services, serverless cloud functions, and database modeling.",
+  },
+  {
+    label: "Payment Integrations",
+    description:
+      "Payment gateways, checkout flows, transaction management, and billing workflows.",
+  },
+  {
+    label: "Cloud Deployment",
+    description:
+      "Production releases, DNS setup, cloud hosting configuration, and automated builds.",
+  },
+  {
+    label: "Third-Party Integrations",
+    description:
+      "Messaging (email/SMS/WhatsApp), analytics, CMS platforms, and external APIs.",
+  },
+  {
+    label: "Maintenance & Support",
+    description:
+      "Post-launch technical support, performance audits, bug fixes, and feature iterations.",
+  },
 ];
 
 export const skillsList = [
@@ -108,7 +132,7 @@ export const projectsList = [
     title: "Hoto Offers Digital Ecosystem",
     description:
       "A multi-surface production ecosystem including a customer mobile app for hyperlocal offer discovery, a vendor app for real-time promotion management, an administrative operations dashboard, and an optimized marketing website.",
-    weblink: "https://hotooffers.com",
+    weblink: "https://hoto-offers.netlify.app/",
     gitlink: "#",
   },
   // Shopify Custom Storefront
